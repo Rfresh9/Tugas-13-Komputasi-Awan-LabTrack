@@ -1,0 +1,12 @@
+{
+  "name": "labtrack-frontend",
+  "version": "1.0.0",
+  "description": "Front-end aplikasi LabTrack dengan manajemen dependencies dan development configuration (Twelve-Factor App)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
